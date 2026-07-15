@@ -83,14 +83,6 @@ Perform end-to-end sales analysis to answer key business questions such as:
 
 ---
 
-## Repository Structure
-
-├── Blinkit Analysis.ipynb
-├── blinkit_data.csv
-├── README.md
-
----
-
 ## Skills Demonstrated
 
 - Exploratory Data Analysis (EDA)
@@ -107,5 +99,7 @@ Perform end-to-end sales analysis to answer key business questions such as:
 ## Author
 
 Anupam Kumar Tiwari
+
 LinkedIn: https://www.linkedin.com/in/anupam-kumar-tiwari-30158b20b/
+
 GitHub: https://github.com/panupam2005?tab=repositories
